@@ -1,0 +1,32 @@
+chavez179.2israel
+54
+9
+
+Nombre: Chavez
+Edad: 48
+Promedio: 9.6
+
+Nombre: Israel
+Edad: 45
+Promedio: 9.5
+
+Nombre: chavezxx
+Edad: 54
+Promedio: 9.1
+Agregado con exito!
+
+Nombre: rodrigo
+Edad: 5
+Promedio: 6
+
+Nombre: cd "c:\Users\ASUS\OneDrive\Documentos\Programacion I - Par. 4\PRACTICAS\PRACTICA_12\" ; if ($?) { g++ Ejercicio_12_03.cpp -o Ejercicio_12_03 } ; if ($?) { .\Ejercicio_12_03 }
+Edad: 0
+Promedio: 1.72192e-40
+
+Nombre: Chein
+Edad: 654
+Promedio: 0.22
+
+Nombre: xd
+Edad: 6
+Promedio: 5

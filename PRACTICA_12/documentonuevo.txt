@@ -1,0 +1,3 @@
+Lineas: 13
+Palabras: 101
+Caracteres: 489

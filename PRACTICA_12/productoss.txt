@@ -1,0 +1,2 @@
+Producto: Pan | Precio: 15
+Producto: arroz | Precio: 8
